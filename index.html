@@ -2,105 +2,121 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
 <header>
-    <h1>Game Shop</h1>
-    <p><strong>Game Shop</strong> - магазин по продаже дисков для PlayStation по доступным ценам</p>
+    <img
+            src="images/gg.png"
+            class="logo"
+            alt="Logotype"
+            width="150" height="150"
+            loading="lazy"
+    />
+    <div class="title-block">
+        <h1 class="head">GG Store</h1>
+        <p class="subtitle"><strong>Good Game Store</strong> - магазин по продаже игровых дисков по доступным
+            ценам</p>
+        <nav>
+            <ul>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#availability">Наличие</a></li>
+                <li><a href="#order">Заказать</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
-<blockquote>
-    <p>❝ Я уже говорил тебе, что такое безумие, а? Безумие – это точное повторение одного и того же действия. Раз за
-        разом, в надежде на изменение ❞</p>
-    <p><cite>Ваас Монтенегро</cite></p>
-</blockquote>
-<nav>
-    <ul>
-        <li><a href="#services">Услуги</a></li>
-        <li><a href="#availability">Наличие</a></li>
-        <li><a href="#order">Заказать</a></li>
-        <li><a href="#contacts">Контакты</a></li>
-    </ul>
-</nav>
-<section>
-    <h2 id="services">Услуги</h2>
-    <ul>
-        <li>Покупка дисков
-            <p>В нашем магазине вы сможете найти диски по саммы дешевым ценам</p>
-        </li>
-        <li>Trade-in
-            <p>Вы можете сдать свой диск в trade-in и получить скидку на новый</p>
-        </li>
-        <li>Заказ дисков
-            <p>Если в нашем магазине не оказалось нужного диска, вы можете оставить заявку</p>
-        </li>
-    </ul>
-</section>
-<section>
+<main>
+    <blockquote>
+        <p>❝ Я уже говорил тебе, что такое безумие, а? Безумие – это точное повторение одного и того же действия. Раз за
+            разом, в надежде на изменение ❞</p>
+        <p><cite>Ваас Монтенегро (Far Cry 3)</cite></p>
+    </blockquote>
+    <section id="services">
+        <h2>Услуги</h2>
+        <div class="services">
+            <div class="service">
+                <h3>Покупка дисков</h3>
+                <p>В нашем магазине вы сможете найти диски по самым дешевым ценам</p>
+            </div>
+            <div class="service">
+                <h3>Trade-in</h3>
+                <p>Вы можете сдать свой диск в trade-in и получить скидку на новый</p>
+            </div>
+            <div class="service">
+                <h3>Заказ дисков</h3>
+                <p>Если в нашем магазине не оказалось нужного диска, вы можете оставить заявку</p>
+            </div>
+        </div>
+    </section>
     <h2 id="availability">В наличии</h2>
+    <section class="products">
 
-    <article>
-        <h3>
-            <a href="gta5.html">Grand Theft Auto 5</a>
-        </h3>
-        <p>Цена: 3499 ₽</p>
-        <img
-                src="/images/gta5.jpg"
-                alt="Grand Theft Auto 5"
-                width="210" height="270"
-                loading="lazy"
-        /> <br>
+        <article class="card">
+            <h3>
+                <a href="gta5.html">Grand Theft Auto 5</a>
+            </h3>
+            <img
+                    src="/images/gta5.jpg"
+                    alt="Grand Theft Auto 5"
+                    width="210" height="270"
+                    loading="lazy"
+            /> <br>
+            <p>3499 ₽</p>
+            <button>В корзину</button>
+        </article>
 
-        <button>Добавить в корзину</button>
-    </article>
+        <article class="card">
+            <h3>
+                <a href="tlou2.html">The Last Of Us. Part II</a>
+            </h3>
+            <img
+                    src="/images/theLastOfUsPart2.jpg"
+                    alt="The Last Of Us Part 2"
+                    width="210" height="270"
+                    loading="lazy"
+            /> <br>
+            <p>3499 ₽</p>
+            <button>В корзину</button>
+        </article>
 
-    <article>
-        <h3>
-            <a href="tlou2.html">The Last Of Us. Part II</a>
-        </h3>
-        <p>Цена: 3499 ₽</p>
-        <img
-                src="/images/theLastOfUsPart2.jpg"
-                alt="The Last Of Us Part 2"
-                width="210" height="270"
-                loading="lazy"
-        /> <br>
-        <button>Добавить в корзину</button>
-    </article>
+        <article class="card">
+            <h3>
+                <a href="rdr2.html">Red Dead Redemption 2</a>
+            </h3>
+            <img
+                    src="/images/redDeadRedemption2.jpeg"
+                    alt="Red Dead Redemption 2"
+                    width="210" height="270"
+                    loading="lazy"
+            > <br>
+            <p><s>3499</s> 3199 ₽</p>
+            <button>В корзину</button>
+        </article>
+    </section>
 
-    <article>
-        <h3>
-            <a href="rdr2.html">Red Dead Redemption 2</a>
-        </h3>
-        <p>Цена: <s>3499</s> 3199 ₽</p>
-        <img
-                src="/images/redDeadRedemption2.jpeg"
-                alt="Red Dead Redemption 2"
-                width="210" height="270"
-                loading="lazy"
-        > <br>
-    </article>
-    <button>Добавить в корзину</button>
-</section>
+    <section id="order">
+        <h2>Заказать диск</h2>
+        <p>Не нашли нужный диск? Оставьте заявку и мы свяжемся с Вами!</p>
+        <form class="order">
+            <label for="name">Имя</label>
+            <input type="text" , id="name" name="name" required><br>
 
-<section>
-    <h2 id="order">Заказать диск</h2>
-    <p>Не нашли нужный диск? Оставьте заявку и мы свяжемся с Вами!</p>
-    <form>
-        <label for="name">Имя</label>
-        <input type="text" , id="name" name="name" required><br>
+            <label for="phone">Номер телефона</label>
+            <input type="tel" id="phone" name="phone" inputmode="tel" required><br>
 
-        <label for="phone">Номер телефона</label>
-        <input type="tel" id="phone" name="phone" inputmode="tel" required><br>
+            <label for="game">Название игры</label>
+            <input type="text" id="game" name="game" inputmode="email" required><br>
 
-        <label for="game">Название игры</label>
-        <input type="text" id="game" name="game" inputmode="email" required><br>
+            <button type="submit">Заказать</button>
+        </form>
+    </section>
+</main>
 
-        <button type="submit">Заказать</button>
-    </form>
-</section>
-
-<footer>
-    <h2 id="contacts">Контакты</h2>
+<footer id="contacts">
+    <h2>Контакты</h2>
     <ul>
         <li>Телефон: <a href="tel:88005553535">8(800)-555-35-35</a></li>
         <li>Почта: <a href="mailto:game.shop@gmail.com">game.shop@gmail.com</a></li>
