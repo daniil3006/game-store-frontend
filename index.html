@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <img
+            src="images/gg.png"
+            class="logo"
+            alt="Logotype"
+            width="150" height="150"
+            loading="lazy"
+    />
+    <div class="title-block">
+        <h1 class="head">GG Store</h1>
+        <p class="subtitle"><strong>Good Game Store</strong> - магазин по продаже игровых дисков по доступным
+            ценам</p>
+        <nav>
+            <ul>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#availability">Наличие</a></li>
+                <li><a href="#order">Заказать</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main>
+    <blockquote>
+        <p>❝ Я уже говорил тебе, что такое безумие, а? Безумие – это точное повторение одного и того же действия. Раз за
+            разом, в надежде на изменение ❞</p>
+        <p><cite>Ваас Монтенегро (Far Cry 3)</cite></p>
+    </blockquote>
+    <section id="services">
+        <h2>Услуги</h2>
+        <div class="services">
+            <div class="service">
+                <h3>Покупка дисков</h3>
+                <p>В нашем магазине вы сможете найти диски по самым дешевым ценам</p>
+            </div>
+            <div class="service">
+                <h3>Trade-in</h3>
+                <p>Вы можете сдать свой диск в trade-in и получить скидку на новый</p>
+            </div>
+            <div class="service">
+                <h3>Заказ дисков</h3>
+                <p>Если в нашем магазине не оказалось нужного диска, вы можете оставить заявку</p>
+            </div>
+        </div>
+    </section>
+    <h2 id="availability">В наличии</h2>
+    <section class="products">
+
+        <article class="card">
+            <h3>
+                <a href="gta5.html">Grand Theft Auto 5</a>
+            </h3>
+            <img
+                    src="/images/gta5.jpg"
+                    alt="Grand Theft Auto 5"
+                    width="210" height="270"
+                    loading="lazy"
+            />
+            <p>3499 ₽</p>
+            <button>В корзину</button>
+        </article>
+
+        <article class="card">
+            <h3>
+                <a href="tlou2.html">The Last Of Us. Part II</a>
+            </h3>
+            <img
+                    src="/images/theLastOfUsPart2.jpg"
+                    alt="The Last Of Us Part 2"
+                    width="210" height="270"
+                    loading="lazy"
+            />
+            <p>3499 ₽</p>
+            <button>В корзину</button>
+        </article>
+
+        <article class="card">
+            <h3>
+                <a href="rdr2.html">Red Dead Redemption 2</a>
+            </h3>
+            <img
+                    src="/images/redDeadRedemption2.jpeg"
+                    alt="Red Dead Redemption 2"
+                    width="210" height="270"
+                    loading="lazy"
+            >
+            <p><s>3499</s> 3199 ₽</p>
+            <button>В корзину</button>
+        </article>
+    </section>
+
+    <section id="order">
+        <h2>Заказать диск</h2>
+        <p>Не нашли нужный диск? Оставьте заявку и мы свяжемся с Вами!</p>
+        <form class="order">
+            <label for="name">Имя</label>
+            <input type="text" , id="name" name="name" required>
+
+            <label for="phone">Номер телефона</label>
+            <input type="tel" id="phone" name="phone" inputmode="tel" required>
+
+            <label for="game">Название игры</label>
+            <input type="text" id="game" name="game" inputmode="email" required>
+
+            <button type="submit">Заказать</button>
+        </form>
+    </section>
+</main>
+
+<footer id="contacts">
+    <h2>Контакты</h2>
+    <ul>
+        <li>Телефон: <a href="tel:88005553535">8(800)-555-35-35</a></li>
+        <li>Почта: <a href="mailto:game.shop@gmail.com">game.shop@gmail.com</a></li>
+        <li>Адрес: Кронверский проспект 49, Санкт-Петербург</li>
+    </ul>
+</footer>
+</body>
+</html>
