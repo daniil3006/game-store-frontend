@@ -111,6 +111,11 @@ blockquote {
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
 }
 
+.card img {
+    width: 210px;
+    height: 270px;
+}
+
 .card button {
     padding: 10px;
     color: #fff;

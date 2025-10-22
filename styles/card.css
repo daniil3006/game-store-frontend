@@ -46,6 +46,11 @@ h1, h2 {
     margin-top: -50px;
 }
 
+.main-card img {
+    width: 210px;
+    height: 270px;
+}
+
 .info-card {
     padding: 16px;
 }
