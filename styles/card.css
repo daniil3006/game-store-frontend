@@ -6,8 +6,11 @@ body {
     margin-left: 20px;
 }
 
+header {
+    margin-top: 15px;
+}
+
 header a {
-    border: none;
     background: #de231e;
     border-radius: 10px;
     color: #fff;
@@ -16,43 +19,21 @@ header a {
     transition: 0.2s;
 }
 
-header a:hover {
-    background: #980c24;
-}
-
-.info-card a {
-    border: none;
-    background: #de231e;
-    border-radius: 10px;
-    color: #fff;
-    text-decoration: none;
-    padding: 5px 10px;
-    transition: 0.2s;
-}
-
-.info-card a:hover {
-    background: #980c24;
-}
 
 h1, h2 {
+    margin: 10px 0;
     font-size: 28px;
-    margin-top: 30px;
 }
 
 .main-card {
     display: flex;
     align-items: center;
     gap: 40px;
-    margin-top: -50px;
 }
 
 .main-card img {
     width: 210px;
     height: 270px;
-}
-
-.info-card {
-    padding: 16px;
 }
 
 .info-card button {
@@ -77,14 +58,8 @@ h1, h2 {
 }
 
 .info-card p {
-    font-size: 28px;
-    margin-top: 20px;
-    margin-bottom: 10px;
-}
-
-.info-card table {
-    width: 100%;
-    border-collapse: collapse;
+    font-size: 25px;
+    /*margin: 0;*/
 }
 
 .info-card td {
