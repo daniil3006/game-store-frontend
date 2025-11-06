@@ -19,6 +19,10 @@ header a {
     transition: 0.2s;
 }
 
+header a:hover {
+    background: #980c24;
+}
+
 h1, h2 {
     margin: 10px 0;
     font-size: 28px;

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../css/order.css">
+    <script src="../js/loading_time.js"></script>
+    <script src="../js/active.js"></script>
+</head>
+<body>
+<header>
+    <h2>Заказать диск</h2>
+    <nav>
+        <ul class="navigation">
+            <li><a href="../index.html">Каталог</a></li>
+            <li><a href="order.html">Заказать</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <p>Не нашли нужный диск? Оставьте заявку и мы свяжемся с Вами!</p>
+    <form class="order">
+        <label for="name">Имя</label>
+        <input type="text" , id="name" name="name" required>
+
+        <label for="phone">Номер телефона</label>
+        <input type="tel" id="phone" name="phone" inputmode="tel" required>
+
+        <label for="game">Название игры</label>
+        <input type="text" id="game" name="game" inputmode="email" required>
+
+        <button type="submit">Заказать</button>
+    </form>
+</main>
+<footer><div class="loading"></div></footer>
+</body>
+</html>

@@ -17,9 +17,7 @@ p, li, a, input, button {
     font-weight: 400;
 }
 
-
 header {
-    position: sticky;
     top: 0;
     display: flex;
     padding: 10px 20px;
@@ -70,6 +68,10 @@ nav a {
 
 nav a:hover {
     background-color: #980c24;
+}
+
+nav a.active {
+    background: #980c24;
 }
 
 blockquote {
@@ -124,6 +126,7 @@ blockquote {
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
     border-radius: 10px;
     padding: 10px;
+    margin-bottom: 20px;
     transition: 0.2s;
 }
 
@@ -146,47 +149,6 @@ blockquote {
 }
 
 .card button:hover {
-    background-color: #980c24;
-}
-
-#order {
-    margin-left: 10px;
-}
-
-#order h2 {
-    font-size: 25px;
-    color: #333;
-    margin-bottom: 10px;
-}
-
-#order p {
-    font-size: 18px;
-    color: #333;
-}
-
-.order {
-    display: flex;
-    flex-direction: column;
-    max-width: 550px;
-}
-
-.order input {
-    border-radius: 5px;
-    border: solid #ccc 1px;
-    padding: 5px;
-    margin: 10px 0;
-}
-
-.order button {
-    color: white;
-    padding: 10px;
-    border: #de231e solid 1px;
-    border-radius: 8px;
-    background-color: #de231e;
-    transition: 0.2s;
-}
-
-.order button:hover {
     background-color: #980c24;
 }
 
@@ -215,10 +177,6 @@ blockquote {
 @media (max-width: 700px) {
     .logo {
         display: none;
-    }
-
-    header {
-        position: static;
     }
 
     .services {
