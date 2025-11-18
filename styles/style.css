@@ -19,6 +19,8 @@ p, li, a, input, button {
 
 
 header {
+    position: sticky;
+    top: 0;
     display: flex;
     padding: 10px 20px;
     align-items: flex-start;
@@ -51,20 +53,15 @@ header {
 }
 
 nav ul {
+    justify-content: space-around;
     list-style-type: none;
     display: flex;
-    margin: 10px;
-}
-
-nav li {
-    margin: 0 40px;
 }
 
 nav a {
     border: #de231e solid 1px;
     background-color: #de231e;
     border-radius: 20px;
-    max-width: 10px;
     color: #fff;
     padding: 10px;
     text-decoration: none;
@@ -213,4 +210,36 @@ blockquote {
 #contacts a {
     text-decoration: none;
     color: #333;
+}
+
+@media (max-width: 700px) {
+    .logo {
+        display: none;
+    }
+
+    header {
+        position: static;
+    }
+
+    .services {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 500px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    nav li {
+        margin: 20px
+    }
 }
