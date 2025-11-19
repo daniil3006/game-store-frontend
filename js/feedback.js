@@ -15,7 +15,7 @@ form.addEventListener("submit", e => {
 
     const data = {name, email, comment};
     feedback.push(data);
-    localStorage.setItem("feedback", JSON.parse(feedback));
+    localStorage.setItem("feedback", JSON.stringify(feedback));
     render();
     form.reset();
 });
@@ -40,7 +40,7 @@ function editItem(index) {
         return;
     }
     feedback[index].comment = update
-    localStorage.setItem("feedback", JSON.parse(feedback));
+    localStorage.setItem("feedback", JSON.stringify(feedback));
     render();
 }
 
