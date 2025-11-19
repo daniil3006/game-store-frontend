@@ -1,7 +1,24 @@
 const form = document.querySelector(".feedback");
-const template = document.getElementById("feedback-template");
-const list = document.getElementById("feedback-list");
+const template = document.querySelector(".feedback-template");
+const list = document.querySelector(".feedback-list");
 let feedback = JSON.parse(localStorage.getItem("feedback")) || [];
+
+form.addEventListener("submit", e => {
+    const name = document.getElementById("name").value
+    const email = document.getElementById("email").value
+    const comment = document.getElementById("comment").value
+
+    if (comment.length < 10) {
+        alert("Отзыв должен быть не меньше 10 символов");
+        return;
+    }
+
+    const data = {name, email, comment};
+    feedback.push(data);
+    localStorage.setItem("feedback", JSON.parse(feedback));
+    render();
+    form.reset();
+});
 
 function render() {
     list.innerHTML = "";
@@ -11,37 +28,19 @@ function render() {
         copy.querySelector(".feedback-phone").textContent = "Почта: " + item.email;
         copy.querySelector(".feedback-comment").textContent = "Отзыв: " + item.comment;
         copy.querySelector(".edit").onclick = () => editItem(index);
-        list.appendChild(copy);
+        list.append(copy);
     });
 }
 
-form.addEventListener("submit", e => {
-    e.preventDefault();
-    const name = document.getElementById("name").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const comment = document.getElementById("comment").value.trim();
-
-    if (comment.length < 10) {
-        alert("Отзыв должен быть не меньше 10 символов");
-        return;
-    }
-
-    const data = {name, email, comment};
-    feedback.push(data);
-    localStorage.setItem("feedback", JSON.stringify(feedback));
-    render();
-    form.reset();
-});
-
 function editItem(index) {
-    const current = feedback[index];
-    const update = prompt("Изменить", current.comment);
+    const currItem = feedback[index];
+    const update = prompt("Изменить", currItem.comment);
     if (update.trim().length < 10) {
         alert("Минимум 10 символов");
         return;
     }
-    feedback[index].comment = update.trim();
-    localStorage.setItem("feedback", JSON.stringify(feedback));
+    feedback[index].comment = update
+    localStorage.setItem("feedback", JSON.parse(feedback));
     render();
 }
 
