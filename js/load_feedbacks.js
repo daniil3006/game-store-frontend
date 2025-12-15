@@ -27,7 +27,7 @@ async function loadFeedbacks() {
     feedbacksList.innerHTML = ""
 
     try {
-        const randID = Math.floor(Math.random() * 10) + 1
+        const randID = Math.floor(Math.random() * 100) + 1
         const response = await fetch(`https://jsonplaceholder.typicode.com/comments?postId=${randID}`)
 
         if (response.status === 404) {
@@ -69,7 +69,7 @@ async function loadFeedbacks() {
 }
 
 function editItem(index) {
-    const currItem = feedback[index];
+    const currItem = personalFeedbacks[index];
     const update = prompt("Изменить", currItem.comment);
     if (update.trim().length < 10) {
         alert("Минимум 10 символов");
