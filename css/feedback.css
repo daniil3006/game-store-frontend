@@ -112,6 +112,12 @@ header a.active {
     align-items: center;
 }
 
+#ratingChart {
+    max-width: 400px;
+    height: 250px;
+    margin: 20px auto;
+}
+
 .loading {
     width: 15px;
     height: 15px;
@@ -127,7 +133,6 @@ header a.active {
         transform: rotate(360deg);
     }
 }
-
 
 
 @media (max-width: 850px) {

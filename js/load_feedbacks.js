@@ -1,13 +1,20 @@
+import {renderRatingsChart} from "./ratingsChart.js";
+
 const feedbacksList = document.querySelector(".feedback-list")
 const feedbackTemplate = document.querySelector(".feedback-template")
 const form = document.querySelector(".feedback");
 const load = document.querySelector(".loading")
 
-let personalFeedbacks = JSON.parse(localStorage.getItem("feedback")) || [];
+// Store.js используется как обертка над localStorage
+// store.get(key, value) - достать данные из localStorage
+// store.set(key, value) - положить данные в localStorage
+let personalFeedbacks = store.get("feedback") || []
+let serverFeedbacks = [];
 
 form.addEventListener("submit", e => {
     const name = document.getElementById("name").value
     const email = document.getElementById("email").value
+    const rating = Number(document.querySelector('input[name="rating"]:checked').value)
     const comment = document.getElementById("comment").value
 
     if (comment.length < 10) {
@@ -15,9 +22,9 @@ form.addEventListener("submit", e => {
         return;
     }
 
-    const data = {name, email, comment};
+    const data = {name, email, rating, comment};
     personalFeedbacks.push(data);
-    localStorage.setItem("feedback", JSON.stringify(personalFeedbacks));
+    store.set("feedback", personalFeedbacks)
     loadFeedbacks()
     form.reset();
 });
@@ -41,10 +48,13 @@ async function loadFeedbacks() {
 
         JSONResponse.forEach(item => {
             const fb = feedbackTemplate.content.cloneNode(true)
+            const rating = Math.floor(Math.random() * 5) + 1;
             fb.querySelector(".feedback-name").textContent = "Имя: " + item.name
             fb.querySelector(".feedback-phone").textContent = "Почта: " + item.email
+            fb.querySelector(".feedback-rating").textContent = "Оценка: " + rating;
             fb.querySelector(".feedback-comment").textContent = "Отзыв: " + item.body
             fb.querySelector(".edit").remove()
+            serverFeedbacks.push({rating})
             feedbacksList.append(fb)
         })
 
@@ -52,18 +62,18 @@ async function loadFeedbacks() {
             const fb = feedbackTemplate.content.cloneNode(true)
             fb.querySelector(".feedback-name").textContent = "Имя: " + item.name
             fb.querySelector(".feedback-phone").textContent = "Почта: " + item.email
+            fb.querySelector(".feedback-rating").textContent = "Оценка: " + item.rating;
             fb.querySelector(".feedback-comment").textContent = "Отзыв: " + item.comment
 
             fb.querySelector(".edit").onclick = () => editItem(index)
 
             feedbacksList.append(fb)
         })
-    }
-    catch (error) {
-        feedbacksList.innerHTML = `<p class="error">${error.message}</p>`
-    }
 
-    finally {
+        renderRatingsChart([...personalFeedbacks, ...serverFeedbacks]);
+    } catch (error) {
+        feedbacksList.innerHTML = `<p class="error">${error.message}</p>`
+    } finally {
         load.style.display = "none"
     }
 }
@@ -76,7 +86,7 @@ function editItem(index) {
         return;
     }
     personalFeedbacks[index].comment = update
-    localStorage.setItem("feedback", JSON.stringify(personalFeedbacks));
+    store.set("feedback", personalFeedbacks)
     loadFeedbacks();
 }
 
