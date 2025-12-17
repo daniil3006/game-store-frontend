@@ -38,7 +38,7 @@ export function renderRatingsChart(feedbacks) {
                 backgroundColor: "#de231e",
                 borderRadius: 5
             }],
-            labels: ["5", "4", "3", "2", "1"]
+            labels: ["5 звёзд", "4 звезды", "3 звезды", "2 звезды", "1 звезда"]
         },
         options: {
             indexAxis: 'y',
