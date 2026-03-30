@@ -8,7 +8,7 @@ const load = document.querySelector(".loading")
 // Store.js используется как обертка над localStorage
 // store.get(key, value) - достать данные из localStorage
 // store.set(key, value) - положить данные в localStorage
-let personalFeedbacks = store.get("feedback") || []
+let personalFeedbacks = store.get("feedback")
 let serverFeedbacks = [];
 
 form.addEventListener("submit", e => {
